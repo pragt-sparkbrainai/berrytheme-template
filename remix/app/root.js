@@ -46,7 +46,7 @@ export const links = () => [
 // export meta
 export const meta = () => ({
     charset: 'utf-8',
-    title: 'Berry - React Material Admin Dashboard Template',
+    title: 'Pilot Testers',
     viewport: 'width=device-width,initial-scale=1',
     description:
         'Start your next React project with Berry admin template. It build with Reactjs, Material-UI, Redux, and Hook for faster web development.'
@@ -70,7 +70,7 @@ export default function App() {
                 <meta property="og:url" content="https://berrydashboard.com/" />
                 <meta property="og:site_name" content="berrydashboard.com" />
                 <meta property="article:publisher" content="https://www.facebook.com/codedthemes" />
-                <meta property="og:title" content="Berry - React Material Dashboard Template" />
+                <meta property="og:title" content="Pilot Testers" />
                 <meta
                     property="og:description"
                     content="Berry Dashboard is made for the faster web application development built using Material-UI, Reactjs, Redux & Hook API."
@@ -78,7 +78,7 @@ export default function App() {
                 <meta property="og:image" content="https://berrydashboard.com/og-image/og-facebook.png" />
                 <meta property="twitter:card" content="summary_large_image" />
                 <meta property="twitter:url" content="https://berrydashboard.com" />
-                <meta property="twitter:title" content="Berry - React Material Dashboard Template" />
+                <meta property="twitter:title" content="Pilot Testers" />
                 <meta
                     property="twitter:description"
                     content="Berry Dashboard is made for the faster web application development built using Material-UI, Reactjs, Redux & Hook API."
