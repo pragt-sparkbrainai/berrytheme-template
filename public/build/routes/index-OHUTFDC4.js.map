@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../app/routes/index.js"],
+  "sourcesContent": ["// project imports\nimport Dashboard from \"./dashboard/default\";\n\n// export meta\nexport const meta = () => ({\n  title: \"Dashboard | Pilot Testers\",\n  description:\n    \"Start your next React project with Berry admin template. It build with Reactjs, Material-UI, Redux, and Hook for faster web development.\",\n});\n\n// ==============================|| DAFAULT PAGE ||============================== //\n\nexport default function Index() {\n  return (\n    <>\n      <Dashboard />\n    </>\n  );\n}\n"],
+  "mappings": ";;;;;;;;;;;;;;;AAcI;AAVG,IAAM,OAAO,OAAO;AAAA,EACzB,OAAO;AAAA,EACP,aACE;AACJ;AAIe,SAAR,QAAyB;AAC9B,SACE,sFACE,6DAAC,qBAAD;AAAA;AAAA;AAAA;AAAA,SAAW,KADb;AAAA;AAAA;AAAA;AAAA,SAEA;AAEJ;",
+  "names": []
+}
