@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../app/routes/sample-page/index.js"],
+  "sourcesContent": ["// material-ui\nimport { Typography } from '@mui/material';\n\n// project imports\nimport MainCard from 'ui-component/cards/MainCard';\n\n// ==============================|| SAMPLE PAGE ||============================== //\n\nconst SamplePage = () => (\n    <MainCard title=\"Sample Card\">\n        <Typography variant=\"body2\">\n            Lorem ipsum dolor sit amen, consenter nipissing eli, sed do elusion tempos incident ut laborers et doolie magna alissa. Ut enif\n            ad minim venice, quin nostrum exercitation illampu laborings nisi ut liquid ex ea commons construal. Duos aube grue dolor in\n            reprehended in voltage veil esse colum doolie eu fujian bulla parian. Exceptive sin ocean cuspidate non president, sunk in culpa\n            qui officiate descent molls anim id est labours.\n        </Typography>\n    </MainCard>\n);\n\nexport default SamplePage;\n"],
+  "mappings": ";;;;;;;;;;AAUQ;AAFR,IAAM,aAAa,MACf,mDAAC,oBAAS,OAAM,eACZ,6DAAC,sBAAW,SAAQ,SAAQ,8bAA5B;AAAA;AAAA;AAAA;AAAA,OAKA,KANJ;AAAA;AAAA;AAAA;AAAA,OAOA;AAGJ,IAAO,sBAAQ;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../app/routes/utils/icons/MaterialIcons.js"],
+  "sourcesContent": ["// material-ui\nimport { styled } from '@mui/material/styles';\nimport { Card } from '@mui/material';\n\n// project imports\nimport MainCard from 'ui-component/cards/MainCard';\nimport SecondaryAction from 'ui-component/cards/CardSecondaryAction';\n\n// styles\nconst IFrameWrapper = styled('iframe')(({ theme }) => ({\n    height: 'calc(100vh - 210px)',\n    border: '1px solid',\n    borderColor: theme.palette.primary.light\n}));\n\n// ============================|| MATERIAL ICONS ||============================ //\n\nconst MaterialIcons = () => (\n    <MainCard title=\"Material Icons\" secondary={<SecondaryAction link=\"https://next.material-ui.com/components/material-icons/\" />}>\n        <Card sx={{ overflow: 'hidden' }}>\n            <IFrameWrapper title=\"Material Icon\" width=\"100%\" src=\"https://material-ui.com/components/material-icons/\" />\n        </Card>\n    </MainCard>\n);\n\nexport default MaterialIcons;\n"],
+  "mappings": ";;;;;;;;;;;;;;AAkBgD;AAThD,IAAM,gBAAgB,eAAO,QAAQ,EAAE,CAAC,EAAE,MAAM,OAAO;AAAA,EACnD,QAAQ;AAAA,EACR,QAAQ;AAAA,EACR,aAAa,MAAM,QAAQ,QAAQ;AACvC,EAAE;AAIF,IAAM,gBAAgB,MAClB,mDAAC,oBAAS,OAAM,kBAAiB,WAAW,mDAAC,+BAAgB,MAAK,6DAAtB;AAAA;AAAA;AAAA;AAAA,OAAgF,GACxH,6DAAC,gBAAK,IAAI,EAAE,UAAU,SAAS,GAC3B,6DAAC,iBAAc,OAAM,iBAAgB,OAAM,QAAO,KAAI,wDAAtD;AAAA;AAAA;AAAA;AAAA,OAA2G,KAD/G;AAAA;AAAA;AAAA;AAAA,OAEA,KAHJ;AAAA;AAAA;AAAA;AAAA,OAIA;AAGJ,IAAO,wBAAQ;",
+  "names": []
+}
